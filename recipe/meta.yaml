@@ -9,7 +9,7 @@ source:
   sha256: 56df26cf53f8af902b4a94328abc9922a343b0b696b71c9a6dc40bbf38af01c2
 
 build:
-  number: 0
+  number: 1
   noarch: python
   script: {{ PYTHON }} -m pip install . --no-deps -vv
 
@@ -26,7 +26,7 @@ requirements:
     - netcdf4
     - numpy >1.12,!=1.22.4
     - py-opencv
-    - scipy >=1.0,<1.14
+    - scipy >=1.0,<2
     - spefile
     - tifffile >=2019
     - pandas
