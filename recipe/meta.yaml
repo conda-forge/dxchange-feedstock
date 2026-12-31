@@ -1,4 +1,4 @@
-{% set version = "0.3.0" %}
+{% set version = "0.3.2" %}
 
 package:
   name: dxchange
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://github.com/data-exchange/dxchange/archive/v{{ version }}.tar.gz
-  sha256: ceab822221405cfd3ba6c61fc7e9a8ce20b610d1a59bbb97f86ec2482517919a
+  sha256: 56df26cf53f8af902b4a94328abc9922a343b0b696b71c9a6dc40bbf38af01c2
 
 build:
   number: 0
